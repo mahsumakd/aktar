@@ -1,0 +1,13 @@
+Package: aktar-etap
+Version: 1.2.0
+Architecture: all
+Section: education
+Priority: optional
+Maintainer: Mahsum Akdemir <mahsum.akd@gmail.com>
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, libqrencode4, iproute2, network-manager, hicolor-icon-theme
+Recommends: dnsmasq-base
+Description: Aktar - Kablosuz dosya aktarimi
+ Android, iPhone, Windows, macOS ve Linux cihazlarla yerel ag uzerinden
+ tarayicida dosya gonderme ve alma. QR kod, PIN, kabul denetimi ve
+ NetworkManager gecici ag secenegi.
+ Gelistirici: Mahsum Akdemir <mahsum.akd@gmail.com>.

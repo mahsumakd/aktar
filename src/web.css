@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#edf3f8;color:#142f51;font:16px/1.45 system-ui,sans-serif}
+body:before{content:"";background:#112c53;position:absolute;top:0;left:0;right:0;height:155px;z-index:-1}
+[hidden]{display:none!important}
+main{max-width:562px;margin:auto;padding:24px 16px}
+header,.bar,li,a{display:flex;align-items:center;gap:12px}
+header{color:white;margin:0 2px 24px}header svg{flex:none}
+h1,h2,p,ul{margin:0}h1{font-size:29px;line-height:1.1;letter-spacing:-1px}header p{color:#c4deed;font-size:14px;margin-top:3px}
+section{background:white;border-radius:20px;padding:22px;box-shadow:0 4px 18px #19365c0d;margin-bottom:16px}
+h2{font-size:21px;letter-spacing:-.4px}
+section p{color:#53667a;margin:8px 0 22px}
+button{cursor:pointer;color:white;background:#007771;border:0;border-radius:12px;padding:14px;font:600 16px system-ui;width:100%}
+button:disabled{background:#dae5ea;color:#52687a;cursor:default}
+#exit,#refresh{margin-left:auto;width:auto;padding:10px 14px;font-size:14px}
+#exit{color:white;background:#284773}#refresh{background:#e8f6f4;color:#006860}
+label{font-weight:600;font-size:14px}
+#pin{display:block;width:100%;padding:14px;margin:6px 0 16px;border:1px solid #abbfcc;border-radius:12px;text-align:center;letter-spacing:.34em;font:600 28px monospace;color:#143254}
+#pin:focus,.pick:focus-within{outline:3px solid #42b5a6;outline-offset:2px}
+.pick{display:grid;gap:4px;position:relative;background:#f0f9f8;border:1.5px dashed #6bafa9;text-align:center;border-radius:12px;padding:20px 12px;margin:14px 0;cursor:pointer}
+.pick strong{font-size:17px;color:#006860}
+.pick input{position:absolute;inset:0;height:100%;width:100%;opacity:0;cursor:pointer}
+.pick span,footer,small{font-size:13px;color:#526580;font-weight:400;overflow-wrap:anywhere}
+footer{text-align:center;padding:8px 0}
+progress{width:100%;margin-top:14px;accent-color:#007771}
+ul{list-style:none;padding:0}
+li{padding:13px 0;justify-content:space-between;border-bottom:1px solid #e7edf2;font-size:15px;overflow-wrap:anywhere}
+li:last-child{border:0;padding-bottom:0}
+li b,a b{font-size:13px;flex:none;color:#00716b}
+a{justify-content:space-between;width:100%;color:#142f51;text-decoration:none}
+a small{display:block}
+.pending{color:#925311}.rejected,#uploadStatus,#status{color:#9d3422}
+#uploadStatus:not(:empty),#status:not(:empty){padding:10px 12px;background:#fff3ed;margin:10px 0;border-radius:10px;overflow-wrap:anywhere;font-size:14px}
+@media(max-width:365px){section{padding:16px}header{gap:8px}header svg{width:43px}header p{font-size:12px}#exit{padding:8px}}

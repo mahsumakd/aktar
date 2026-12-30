@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112c53"><title>Aktar</title><link rel="stylesheet" href="web.css"></head>
+<body>
+<main>
+<header><svg width="54" height="54" viewBox="0 0 256 256" aria-hidden="true">
+<rect x="8" y="8" width="240" height="240" rx="58" fill="#106987"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11">
+<path stroke="#fff" d="M38 67h62v113H38zM61 163h16M153 74h68v66h-68zM187 141v21m-24 2h48"/>
+<path stroke="#8af2d8" d="M115 95h22m-9-10 10 10-10 10M141 149h-25m10-10-10 10 10 10M87 48q41-24 83 0"/></g></svg>
+<div><h1>Aktar</h1><p>Kablosuz dosya aktarımı</p></div><button id="exit" hidden>Çıkış</button></header>
+<section id="login">
+<h2>Tahtaya bağlan</h2>
+<p>Aktar ekranındaki 6 haneli PIN kodunu gir.</p>
+<form id="pinform"><label for="pin">PIN kodu</label>
+<input id="pin" type="text" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="off" required placeholder="••••••">
+<button type="submit">Bağlan</button></form>
+</section>
+<p id="status" role="status"></p>
+<div id="transfer" hidden>
+<section>
+<h2>Tahtaya gönder</h2>
+<label class="pick" for="files"><strong>＋ Dosya seç</strong><span id="selection">Birden fazla dosya seçebilirsin.</span>
+<input type="file" id="files" multiple></label>
+<button id="send" disabled>Gönder</button>
+<progress id="progress" value="0" max="100" hidden></progress>
+<div id="uploadStatus" aria-live="polite"></div>
+<ul id="sent" aria-live="polite"></ul></section>
+<section><div class="bar"><h2>Tahtadan al</h2><button id="refresh">Yenile</button></div>
+<ul id="list"></ul></section>
+</div>
+<footer>Yerel ağ · HTTP aktarımı şifreli değildir<br>Mahsum Akdemir</footer>
+</main><script src="web.js"></script></body></html>

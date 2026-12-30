@@ -1,0 +1,10 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Aktar
+Upstream-Contact: Mahsum Akdemir <mahsum.akd@gmail.com>
+
+Files: *
+Copyright: 2026 Mahsum Akdemir
+License: GPL-3
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of version 3 of the GNU General Public License.
+ The full license is included in /usr/share/doc/aktar-etap/LICENSE.

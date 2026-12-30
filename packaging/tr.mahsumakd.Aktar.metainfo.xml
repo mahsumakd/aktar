@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>tr.mahsumakd.Aktar</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Aktar</name>
+  <summary>Send and receive files over a local wireless network</summary>
+  <summary xml:lang="tr">Kablosuz dosya gönderme ve alma</summary>
+  <developer_name>Mahsum Akdemir</developer_name>
+  <description>
+    <p>Transfer files between the board and a mobile browser using a local connection, pairing PIN and QR code. Incoming files require approval on the board.</p>
+    <p xml:lang="tr">Telefon ve bilgisayarlar arasında yerel bağlantıyla dosya aktarır. QR kod ve PIN ile bağlanılır. Gelen dosyalar tahtadaki kullanıcı onayından sonra kaydedilir.</p>
+  </description>
+  <launchable type="desktop-id">tr.mahsumakd.Aktar.desktop</launchable>
+  <update_contact>mahsum.akd@gmail.com</update_contact>
+  <categories><category>Network</category><category>FileTransfer</category></categories>
+</component>

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Aktar
+GenericName=Kablosuz dosya aktarımı
+Comment=Telefon ve bilgisayarlarla kablosuz dosya gönder ve al
+Exec=/usr/bin/aktar
+Icon=aktar
+Terminal=false
+StartupNotify=true
+StartupWMClass=aktar
+Categories=Network;FileTransfer;
+Keywords=Dosya;Aktar;QR;Wi-Fi;Pardus;ETAP;
